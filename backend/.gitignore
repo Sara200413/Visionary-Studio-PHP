@@ -1,0 +1,15 @@
+# Database configuration 
+config/db.php
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Temp files
+*.log
+*.tmp
